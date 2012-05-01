@@ -1,44 +1,59 @@
-Welcome to the django-docs-ja wiki!
-
+現在 1.4 ドキュメントへの追随を進めています。
+ご協力いただける方は以下の手順に従ってください。
 
 翻訳手順
--------
+--------
 
 以下の手順で、 revision 11321から revision 17812 への差分訳を行なってください。
 
-1) issue トラッカーにアサインする
-    issue トラッカーから自分自身にアサインしてください
+1) issue トラッカーにアサインする。
+
+   issue トラッカーから自分自身にアサインしてください。
 
 2) 和訳のソースドキュメントを入手する::
 
-        git clone git://github.com/django-docs-ja/django-docs-ja.git
+    git clone git://github.com/django-docs-ja/django-docs-ja.git
 
 3) Django プロジェクトの svn リポジトリから差分を取得する::
 
-        svn diff -r11321:17812 https://code.djangoproject.com/svn/django/trunk/docs/topics/http/sessions.txt > diff.txt
+    svn diff -r11321:17812 https://code.djangoproject.com/svn/django/trunk/docs/topics/http/sessions.txt > diff.txt
 
-    もし::
+   もし::
 
-        svn: Unable to find repository location for 'https://code.djangoproject.com/svn/django/trunk/docs/...' in revision 11321
+    svn: Unable to find repository location for 'https://code.djangoproject.com/svn/django/trunk/docs/...' in revision 11321
 
-    のようなエラーが出るなら、以下のようにして最新版を取得してください::
+   のようなエラーが出るなら、以下のようにして最新版を取得してください::
 
-        svn cat -r17812 https://code.djangoproject.com/svn/django/trunk/docs/topics/http/sessions.txt > diff.txt
+    svn cat -r17812 https://code.djangoproject.com/svn/django/trunk/docs/topics/http/sessions.txt > diff.txt
 
 4) diff.txt の内容に基づいて、和訳を修正する。
-    注意: diff には、既存の他のドキュメントから、ほとんど変更なく移動してきたものや、他のドキュメントにレイアウト変更されたものがあります。そのような diff を見つけたら、できるだけ、該当のドキュメントも編集するか、Issue にメモを残してください。
-    push/pull-request して、作業完了を Issue にポストして、クローズする。
-    作業内容を誰かにチェックしてもらいたければ、Issueをクローズせず、右側の枠外にある 'Labels' から 'waiting for review' を選んで、「レビュー待ち」にしてください。
+
+   注意: diff には、既存の他のドキュメントから、ほとんど変更なく移動してきたも
+   のや、他のドキュメントにレイアウト変更されたものがあります。そのような diff
+   を見つけたら、できるだけ、該当のドキュメントも編集するか、Issue にメモを残し
+   てください。
+
+5) push/pull-request して、作業完了を Issue にポストして、クローズする。
+
+   作業内容を誰かにチェックしてもらいたければ、 Issue をクローズせず、右側の枠
+   外にある 'Labels' から 'waiting for review' を選んで、「レビュー待ち」にして
+   ください。
 
 ルール
------
+------
 
-和訳では、75−80カラムで折り返してください。テキスト形式でも見栄えよくするためです。
+和訳では、75−80カラムで折り返してください。テキスト形式でも見栄えよくするため
+です。
+
 原則、英数字の前後にスペースを入れます。これもテキストの見栄えのためです。
-専門用語に訳語を当てるときには、初出の箇所で、訳語（英語）のように書いてください。固有名詞は大文字で始めます。一般名詞は、小文字ではじめます。 例： ディスパッチャ (dispacher)、 継承 (inheritance)
+
+専門用語に訳語を当てるときには、初出の箇所で、訳語（英語）のように書いてくださ
+い。固有名詞は大文字で始めます。一般名詞は、小文字ではじめます。
+例：ディスパッチャ (dispacher)、 継承 (inheritance)
 
 ビルド
------
+------
+
 Sphinx v0.6.3 でビルドできます。
 プロジェクトのトップで::
 
@@ -47,10 +62,14 @@ Sphinx v0.6.3 でビルドできます。
 すれば _build ディレクトリ以下にビルドされます。
 
 著作権について
--------------
+--------------
 
-成果物の品質を保ち、より多くの人の手に届けるために、著作物を変更したり、公開したりする上で、スムーズに許諾を得られるようにしたいと思います。
+成果物の品質を保ち、より多くの人の手に届けるために、著作物を変更したり、公開し
+たりする上で、スムーズに許諾を得られるようにしたいと思います。
 
-みなさんから寄せられ、リポジトリにチェックインされた内容は、Django プロジェクトの採用する BSD ライセンスに準じて、変更・配布・公開されます。Ownersは、相互に同意の上で、有償のサービスや書籍として、成果物を公開することがあります。
+みなさんから寄せられ、リポジトリにチェックインされた内容は、Django プロジェクト
+の採用する BSD ライセンスに準じて、変更・配布・公開されます。Ownersは、相互に同
+意の上で、有償のサービスや書籍として、成果物を公開することがあります。
 
-訳文の提出者が明らかなときは、断りのない限り、貢献者としてお名前やidを明記することがあります。
+訳文の提出者が明らかなときは、断りのない限り、貢献者としてお名前やidを明記する
+ことがあります。
