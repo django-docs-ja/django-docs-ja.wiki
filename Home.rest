@@ -4,7 +4,7 @@
 翻訳手順
 --------
 
-以下の手順で、 revision 11321から revision 17812 への差分訳を行なってください。
+以下の手順で、本家リポジトリ revision 007bfddc1fc4977009e431cf9706408316b682af から revision f95baa1d8a8a96f843745118c38b7d13824a1e38 への差分訳を行なってください。
 
 1) issue トラッカーにアサインする。
 
@@ -14,17 +14,14 @@
 
     git clone git://github.com/django-docs-ja/django-docs-ja.git
 
-3) Django プロジェクトの svn リポジトリから差分を取得する::
+3) Django プロジェクトの git リポジトリを取得する::
 
-    svn diff -r11321:17812 https://code.djangoproject.com/svn/django/trunk/docs/topics/http/sessions.txt > diff.txt
+    git clone git://github.com/django/django.git
 
-   もし::
+3) Django プロジェクトの git リポジトリで差分を取得する::
 
-    svn: Unable to find repository location for 'https://code.djangoproject.com/svn/django/trunk/docs/...' in revision 11321
-
-   のようなエラーが出るなら、以下のようにして最新版を取得してください::
-
-    svn cat -r17812 https://code.djangoproject.com/svn/django/trunk/docs/topics/http/sessions.txt > diff.txt
+    cd django
+    git diff 007bfddc1fc4977009e431cf9706408316b682af f95baa1d8a8a96f843745118c38b7d13824a1e38 docs/<target_file> > diff.txt
 
 4) diff.txt の内容に基づいて、和訳を修正する。
 
