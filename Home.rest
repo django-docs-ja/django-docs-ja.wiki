@@ -18,12 +18,12 @@
 
     git clone git://github.com/django/django.git
 
-3) Django プロジェクトの git リポジトリで差分を取得する::
+4) Django プロジェクトの git リポジトリで差分を取得する::
 
     cd django
     git diff 007bfddc1fc4977009e431cf9706408316b682af f95baa1d8a8a96f843745118c38b7d13824a1e38 docs/<target_file> > diff.txt
 
-4) diff.txt の内容に基づいて、和訳を修正する。
+5) diff.txt の内容に基づいて、和訳を修正する。
 
    新規に翻訳するセクションについては、もとの英訳をコメントアウトして残してください。参照::
 
@@ -34,7 +34,7 @@
    を見つけたら、できるだけ、該当のドキュメントも編集するか、Issue にメモを残し
    てください。
 
-5) push/pull-request して、作業完了を Issue にポストして、クローズする。
+6) push/pull-request して、作業完了を Issue にポストして、クローズする。
 
    作業内容を誰かにチェックしてもらいたければ、 Issue をクローズせず、右側の枠
    外にある 'Labels' から 'waiting for review' を選んで、「レビュー待ち」にして
