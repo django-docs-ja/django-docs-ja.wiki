@@ -14,7 +14,7 @@
 
     git clone git://github.com/django-docs-ja/django-docs-ja.git
 
-3) Django プロジェクトの git リポジトリを取得する::
+3) Django プロジェクトの git リポジトリをクローンする::
 
     git clone git://github.com/django/django.git
 
